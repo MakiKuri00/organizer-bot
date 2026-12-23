@@ -1,1 +1,1 @@
-# organizer-bot
+# pi-home-kiosk
